@@ -1,4 +1,3 @@
-```markdown
 # 📄 Chat With Your Notes
 
 A Retrieval-Augmented Generation (RAG) app that lets you upload a PDF and ask questions grounded strictly in that document — not the LLM guessing from general knowledge.
@@ -59,4 +58,3 @@ streamlit run streamlit_app.py
 - Add OCR support for scanned documents
 - Multi-document support (chat across several PDFs at once)
 - Swap similarity search for hybrid search (keyword + vector) to improve broad-question retrieval
-```
